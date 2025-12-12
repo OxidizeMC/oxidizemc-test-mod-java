@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "oxidizemc",
+	"version": "${version}",
+	"name": "OxidizeMC",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"PitchBlackNights"
+	],
+	"license": "MIT",
+	"icon": "assets/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.github.pitchblacknights.oxidizemc.OxidizeMC"
+		],
+		"server": [
+			"com.github.pitchblacknights.oxidizemc.OxidizeMCServer"
+		],
+		"client": [
+			"com.github.pitchblacknights.oxidizemc.OxidizeMCClient"
+		]
+	},
+	"depends": {
+		"fabricloader": "0.18.2",
+		"minecraft": "1.21.10",
+		"java": "21",
+		"fabric-api": "0.138.3+1.21.10"
+	}
+}
